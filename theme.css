@@ -1,0 +1,242 @@
+html.xmas-on.xmas-light {
+  --x-red: #cb1127;
+  --x-red-hover: #c93139;
+  --x-red-edge: #6f151b;
+  --x-accent: #007457;
+  --x-border: #12624c;
+  --x-pop-shadow: rgba(40, 71, 58, 0.3);
+  --x-card-bg: #fffdf6;
+  --x-card-fg: #1d2b24;
+  --x-input-bg: #ffffff;
+  --x-input-border: #b9ad8f;
+  --x-title-shadow: rgba(232, 184, 74, 0.55);
+  --x-card-shadow: 6px 6px 0 rgba(40, 71, 58, 0.28), 0 0 0 1px rgba(154, 111, 18, 0.45);
+  --x-btn-border: #9a6f12;
+  --x-btn-shadow: rgba(40, 71, 58, 0.35);
+  --x-link: #007457;
+}
+
+/* ============================ LOGIN ============================ */
+html.xmas-on.xmas-login.xmas-light body {
+  background:
+    radial-gradient(55% 45% at 80% 8%, rgba(232, 184, 74, 0.3), transparent 70%),
+    linear-gradient(170deg, #fff8ea 0%, #f6ecd5 55%, #ebdfc2 100%) fixed !important;
+  min-height: 100vh;
+}
+
+/* Caja: borde de pixel, sombra dura y franja de bastón de caramelo arriba */
+html.xmas-on.xmas-login form,
+html.xmas-on.xmas-login [class*="card"],
+html.xmas-on.xmas-login [class*="login"],
+html.xmas-on.xmas-login [class*="sign-in"],
+html.xmas-on.xmas-login [class*="signin"] {
+  border: 2px solid var(--x-border) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--x-card-shadow) !important;
+}
+
+html.xmas-on.xmas-login form,
+html.xmas-on.xmas-login [class*="card"] {
+  background-color: var(--x-card-bg) !important;
+  color: var(--x-card-fg);
+}
+
+html.xmas-on.xmas-login form {
+  background-image: repeating-linear-gradient(135deg, #cb1127 0 10px, #fff7ea 10px 20px) !important;
+  background-size: 100% 6px !important;
+  background-repeat: no-repeat !important;
+  background-position: top left !important;
+}
+
+/* Palabras: títulos con sombra de pixel, etiquetas legibles en ambos modos */
+html.xmas-on.xmas-login form h1,
+html.xmas-on.xmas-login form h2,
+html.xmas-on.xmas-login form h3,
+html.xmas-on.xmas-login form legend {
+  color: var(--x-accent) !important;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-shadow: 2px 2px 0 var(--x-title-shadow);
+}
+
+html.xmas-on.xmas-login form label,
+html.xmas-on.xmas-login form p {
+  color: var(--x-card-fg);
+}
+
+/* Campos */
+html.xmas-on.xmas-login form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+html.xmas-on.xmas-login form textarea,
+html.xmas-on.xmas-login form select {
+  background-color: var(--x-input-bg) !important;
+  color: var(--x-card-fg) !important;
+  border: 2px solid var(--x-input-border) !important;
+  border-radius: 10px !important;
+}
+
+html.xmas-on.xmas-login form input::placeholder,
+html.xmas-on.xmas-login form textarea::placeholder {
+  color: var(--x-card-fg);
+  opacity: 0.55;
+}
+
+html.xmas-on.xmas-login form input:focus,
+html.xmas-on.xmas-login form textarea:focus,
+html.xmas-on.xmas-login form select:focus {
+  border-color: linear-gradient(110deg,#e51c24,#b3092a) !important;
+  box-shadow: 0 0 0 3px rgba(232, 184, 74, 0.35) !important;
+  outline: none !important;
+}
+
+html.xmas-on.xmas-login form input[type="checkbox"],
+html.xmas-on.xmas-login form input[type="radio"] { accent-color: var(--x-red); }
+
+/* Botón */
+html.xmas-on.xmas-login button[type="submit"],
+html.xmas-on.xmas-login input[type="submit"],
+html.xmas-on.xmas-login .btn-primary,
+html.xmas-on.xmas-login [class*="btn-primary"] {
+  background: linear-gradient(110deg,#e51c24,#b3092a) !important;
+  border: 2px solid var(--x-btn-border) !important;
+  border-radius: 10px !important;
+  color: white !important;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  box-shadow: 4px 4px 0 var(--x-btn-shadow);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+html.xmas-on.xmas-login button[type="submit"]:hover,
+html.xmas-on.xmas-login .btn-primary:hover,
+html.xmas-on.xmas-login [class*="btn-primary"]:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--x-btn-shadow);
+}
+
+html.xmas-on.xmas-login a { color: var(--x-link) !important; }
+
+/* Saludo sobre la nieve del suelo */
+html.xmas-on.xmas-login #xmas-deco::after {
+  content: "¡ Felices fiestas !";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  text-align: center;
+  font: 800 14px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #12624c;
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* ============================ APP (inbox y demás) ============================ */
+
+/* Línea fina arriba. La barra de la app es fija (z-index 1201): va en la capa de decoración, por encima. */
+html.xmas-on.xmas-app #xmas-deco::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: repeating-linear-gradient(135deg, #cb1127 0 8px, #fff7ea 8px 16px,#008765 16px 24px,#ffda75 24px 32px);
+}
+
+/* Menú lateral: el morado de la marca pasa a verde (el blanco y los grises no cambian) */
+html.xmas-on.xmas-app .MuiDrawer-paper {
+  filter: hue-rotate(-138deg) saturate(0.85);
+}
+
+/* Botones principales: rojo con borde inferior de pixel */
+html.xmas-on.xmas-app .MuiButton-containedPrimary:not(.Mui-disabled),
+html.xmas-on.xmas-app .MuiFab-primary:not(.Mui-disabled) {
+  background-color: var(--x-red);
+  color: #fff7ea;
+  border-radius: 10px;
+  box-shadow: 0 3px 0 var(--x-red-edge);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+html.xmas-on.xmas-app .MuiButton-containedPrimary:not(.Mui-disabled):hover,
+html.xmas-on.xmas-app .MuiFab-primary:not(.Mui-disabled):hover {
+  background-color: var(--x-red-hover);
+  transform: translateY(1px);
+  box-shadow: 0 2px 0 var(--x-red-edge);
+}
+
+html.xmas-on.xmas-app .MuiButton-containedPrimary:not(.Mui-disabled):active {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 var(--x-red-edge);
+}
+
+/* Botones de texto y con borde, y palabras en el color de la marca */
+html.xmas-on.xmas-app .MuiButton-textPrimary:not(.Mui-disabled),
+html.xmas-on.xmas-app .MuiButton-outlinedPrimary:not(.Mui-disabled),
+html.xmas-on.xmas-app .MuiTypography-colorPrimary {
+  color: var(--x-accent);
+}
+
+html.xmas-on.xmas-app .MuiButton-outlinedPrimary:not(.Mui-disabled) {
+  border-color: var(--x-accent);
+  border-radius: 10px;
+}
+
+/* Pestañas */
+html.xmas-on.xmas-app .MuiTab-root.Mui-selected,
+html.xmas-on.xmas-app .MuiTab-root:hover {
+  color: var(--x-accent);
+}
+
+html.xmas-on.xmas-app .MuiTabs-indicator {
+  height: 3px;
+  background: repeating-linear-gradient(135deg, #cb1127 0 6px, #e8b84a 6px 12px);
+}
+
+/* Insignias */
+html.xmas-on.xmas-app .MuiBadge-colorPrimary {
+  background-color: var(--x-red);
+  color: #fff7ea;
+}
+
+/* Cajas flotantes: diálogos, menús y notificaciones con borde de pixel y sombra dura */
+html.xmas-on.xmas-app .MuiDialog-paper,
+html.xmas-on.xmas-app .MuiPopover-paper {
+  border: 2px solid var(--x-border);
+  border-radius: 16px;
+  box-shadow: 5px 5px 0 var(--x-pop-shadow);
+}
+
+/* Barra superior con filo dorado y fondo con un tenue brillo de fiesta (solo imagen: no cambia el color base) */
+html.xmas-on.xmas-app header.MuiAppBar-root {
+  box-shadow: 0 2px 0 rgba(232, 184, 74, 0.85), 0 4px 10px rgba(18, 98, 76, 0.12);
+}
+
+html.xmas-on.xmas-app main {
+  background-image:
+    radial-gradient(40% 30% at 100% 0%, rgba(232, 184, 74, 0.14), transparent 70%),
+    radial-gradient(45% 35% at 0% 100%, rgba(0, 116, 87, 0.1), transparent 70%),
+    radial-gradient(35% 28% at 100% 100%, rgba(203, 17, 39, 0.07), transparent 70%);
+}
+
+html.xmas-on.xmas-app ::selection {
+  background: rgba(232, 184, 74, 0.55);
+  color: inherit;
+}
+
+/* ===== Capa del fondo animado (no bloquea clics) ===== */
+#xmas-deco {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 9996;
+}
+
+#xmas-deco .pixel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}

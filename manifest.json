@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Claro Laraigo - Navidad",
+  "version": "1.6.3",
+  "description": "Tema navideño en pixel art para Claro Laraigo: nieve, luces y fuegos artificiales. Solo cambia la apariencia.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://claro.laraigo.com/*"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://claro.laraigo.com/*"],
+      "css": ["theme.css"],
+      "js": ["newyear-backdrop.js", "app-decor.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Claro Laraigo - Navidad",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    },
+    "default_popup": "popup.html"
+  }
+}
